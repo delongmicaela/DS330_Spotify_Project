@@ -1,1 +1,1 @@
-# DS330_Spotify_Project
+# Behind the Beat: Exploring Spotify Music Trends and Popularity
