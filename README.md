@@ -22,28 +22,25 @@ Data Preprocessing & Derived Metrics
 Visual Idioms & Interactive Features
 Moving beyond the basics of visualizations we are integrating four coordinated visual idioms:
 1. D3.js Interactive Genre Map (Genre Popularity)
-2. 
-a. Encodings:
 
-b. Interaction:
+  a. Encodings:
 
-3. D3.js Correlation Heatmap (What Drives Popularity)
-4. 
-a. Encodings:
+  b. Interaction:
 
-b. Interaction:
+2. D3.js Correlation Heatmap (What Drives Popularity)
+  a. Encodings:
 
-3.Tableau Interactive Box Plots (Explore Popular Tracks)
+  b. Interaction:
 
-a. Encodings: Displays medians, IQR, whiskers and outlier across the popularity tiers.
+3. Tableau Interactive Box Plots (Explore Popular Tracks)
+  a. Encodings: Displays medians, IQR, whiskers and outlier across the popularity tiers.
 
-b. Interaction: Dynamic dropdown filters allow users to slice Track Gener and swap audio dimensions via a Selected Audio Feature parameter calculated in Tableau.
+  b. Interaction: Dynamic dropdown filters allow users to slice Track Gener and swap audio dimensions via a Selected Audio Feature parameter calculated in Tableau.
 
-4.Tableau Popularity Explorer Grid (Popularity Dashboard)
+4. Tableau Popularity Explorer Grid (Popularity Dashboard)
+  a.Encodings: A 2d binned matrix (0.05 bin increments) plotting Danceability v. Energy, where the square color encodes AVG(Popularity) and square size encodes track density (CNTD(Track ID)).
 
-a.Encodings: A 2d binned matrix (0.05 bin increments) plotting Danceability v. Energy, where the square color encodes AVG(Popularity) and square size encodes track density (CNTD(Track ID)).
-
-b. Interaction: Linked genre filtering and cross-view highlighting isolated “sweet spot” feature combinations within any chosen genre. 
+  b. Interaction: Linked genre filtering and cross-view highlighting isolated “sweet spot” feature combinations within any chosen genre. 
 
 
 Collaboration & Project Board
