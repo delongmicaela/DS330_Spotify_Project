@@ -1,0 +1,1537 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1022.1645                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='7237f70287846995919176f5c6aae129c7b848c648efae5c2625ceccbbcb8b1d' _.fcp.WorkbookFingerprinting.true...creator-author-id='7237f70287846995919176f5c6aae129c7b848c648efae5c2625ceccbbcb8b1d' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='7237f70287846995919176f5c6aae129c7b848c648efae5c2625ceccbbcb8b1d' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='7237f70287846995919176f5c6aae129c7b848c648efae5c2625ceccbbcb8b1d' original-version='18.1' source-build='2026.3.0 (20263.26.1022.1645)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Selected Audio Feature' datatype='string' name='[Parameter 2439546192486401]' param-domain-type='list' role='measure' type='nominal' value='&quot;Danceability&quot;'>
+        <calculation class='tableau' formula='&quot;Danceability&quot;' />
+        <members>
+          <member value='&quot;Danceability&quot;' />
+          <member value='&quot;Energy&quot;' />
+          <member value='&quot;Tempo&quot;' />
+          <member value='&quot;Valence&quot;' />
+          <member value='&quot;Acousticness&quot;' />
+        </members>
+      </column>
+    </datasource>
+    <datasource caption='dataset' inline='true' name='federated.0omq7r31yg1xsf17mfg0y1lwowl9' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dataset' name='textscan.00h0iob0qw7r4r1h5hr9h0gwqg4h'>
+            <connection class='textscan' directory='C:/Users/delon/Downloads/dataset.csv' filename='dataset.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.00h0iob0qw7r4r1h5hr9h0gwqg4h' name='dataset.csv' table='[dataset#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='F1' ordinal='0' />
+            <column datatype='string' name='track_id' ordinal='1' />
+            <column datatype='string' name='artists' ordinal='2' />
+            <column datatype='string' name='album_name' ordinal='3' />
+            <column datatype='string' name='track_name' ordinal='4' />
+            <column datatype='integer' name='popularity' ordinal='5' />
+            <column datatype='integer' name='duration_ms' ordinal='6' />
+            <column datatype='boolean' name='explicit' ordinal='7' />
+            <column datatype='real' name='danceability' ordinal='8' />
+            <column datatype='real' name='energy' ordinal='9' />
+            <column datatype='integer' name='key' ordinal='10' />
+            <column datatype='real' name='loudness' ordinal='11' />
+            <column datatype='integer' name='mode' ordinal='12' />
+            <column datatype='real' name='speechiness' ordinal='13' />
+            <column datatype='real' name='acousticness' ordinal='14' />
+            <column datatype='real' name='instrumentalness' ordinal='15' />
+            <column datatype='real' name='liveness' ordinal='16' />
+            <column datatype='real' name='valence' ordinal='17' />
+            <column datatype='real' name='tempo' ordinal='18' />
+            <column datatype='integer' name='time_signature' ordinal='19' />
+            <column datatype='string' name='track_genre' ordinal='20' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[F1]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>F1</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>track_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[track_id]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>track_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>artists</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[artists]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>artists</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>album_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[album_name]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>album_name</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>track_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[track_name]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>track_name</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>popularity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[popularity]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>popularity</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>duration_ms</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[duration_ms]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>duration_ms</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>explicit</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[explicit]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>explicit</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>danceability</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[danceability]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>danceability</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>energy</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[energy]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>energy</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>key</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[key]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>key</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loudness</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[loudness]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>loudness</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mode</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mode]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>mode</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>speechiness</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[speechiness]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>speechiness</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>acousticness</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[acousticness]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>acousticness</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>instrumentalness</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[instrumentalness]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>instrumentalness</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>liveness</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[liveness]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>liveness</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>valence</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[valence]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>valence</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tempo</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[tempo]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>tempo</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>time_signature</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[time_signature]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>time_signature</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>track_genre</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[track_genre]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>track_genre</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Popularity Group' datatype='string' name='[Calculation_2439546181193728]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [popularity] &lt; 35 THEN &quot;Low&quot;&#13;&#10;ELSEIF [popularity] &lt; 70 THEN &quot;Medium&quot;&#13;&#10;ELSE &quot;High&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Dynamic Feature Value' datatype='real' name='[Calculation_2439546193076226]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='CASE [Parameters].[Parameter 2439546192486401]&#13;&#10;WHEN &quot;Danceability&quot; THEN [danceability]&#13;&#10;WHEN &quot;Energy&quot; THEN [energy]&#13;&#10;WHEN &quot;Tempo&quot; THEN [tempo]&#13;&#10;WHEN &quot;Valence&quot; THEN [valence]&#13;&#10;WHEN &quot;Acousticness&quot; THEN [acousticness]&#13;&#10;END' />
+      </column>
+      <column caption='Danceability (bin)' datatype='integer' name='[Danceability (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='-2' formula='[danceability]' peg='0' size='0.05' />
+      </column>
+      <column caption='Energy (bin)' datatype='integer' name='[Energy (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='-2' formula='[energy]' peg='0' size='0.05' />
+      </column>
+      <column caption='dataset.csv' datatype='table' name='[__tableau_internal_object_id__].[dataset.csv_42128350ED09432F9319D4291F1F3AED]' role='measure' type='quantitative' />
+      <column caption='Acousticness' datatype='real' name='[acousticness]' role='measure' type='quantitative' />
+      <column caption='Album Name' datatype='string' name='[album_name]' role='dimension' type='nominal' />
+      <column caption='Artists' datatype='string' name='[artists]' role='dimension' type='nominal' />
+      <column caption='Danceability' datatype='real' name='[danceability]' role='measure' type='quantitative' />
+      <column caption='Duration Ms' datatype='integer' name='[duration_ms]' role='measure' type='quantitative' />
+      <column caption='Energy' datatype='real' name='[energy]' role='measure' type='quantitative' />
+      <column caption='Explicit' datatype='boolean' name='[explicit]' role='dimension' type='nominal' />
+      <column caption='Instrumentalness' datatype='real' name='[instrumentalness]' role='measure' type='quantitative' />
+      <column caption='Key' datatype='integer' name='[key]' role='dimension' type='ordinal' />
+      <column caption='Liveness' datatype='real' name='[liveness]' role='measure' type='quantitative' />
+      <column caption='Loudness' datatype='real' name='[loudness]' role='measure' type='quantitative' />
+      <column caption='Mode' datatype='integer' name='[mode]' role='measure' type='quantitative' />
+      <column caption='Popularity' datatype='integer' name='[popularity]' role='measure' type='quantitative' />
+      <column caption='Speechiness' datatype='real' name='[speechiness]' role='measure' type='quantitative' />
+      <column caption='Tempo' datatype='real' name='[tempo]' role='measure' type='quantitative' />
+      <column caption='Time Signature' datatype='integer' name='[time_signature]' role='measure' type='quantitative' />
+      <column caption='Track Genre' datatype='string' name='[track_genre]' role='dimension' type='nominal' />
+      <column caption='Track Id' datatype='string' name='[track_id]' role='dimension' type='nominal' />
+      <column caption='Track Name' datatype='string' name='[track_name]' role='dimension' type='nominal' />
+      <column caption='Valence' datatype='real' name='[valence]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/delon/AppData/Local/Temp/TableauTemp/#TableauTemp_0mnem2z0jd9rdm12pu4p91almwv5.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/03/2026 06:44:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>F1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[F1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>F1</remote-alias>
+              <ordinal>0</ordinal>
+              <family>dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>114000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>track_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[track_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>track_id</remote-alias>
+              <ordinal>1</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>102013</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>artists</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[artists]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>artists</remote-alias>
+              <ordinal>2</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>21243</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>album_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[album_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>album_name</remote-alias>
+              <ordinal>3</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>27187</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>track_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[track_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>track_name</remote-alias>
+              <ordinal>4</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>52831</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>popularity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[popularity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>popularity</remote-alias>
+              <ordinal>5</ordinal>
+              <family>dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>112</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>duration_ms</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[duration_ms]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>duration_ms</remote-alias>
+              <ordinal>6</ordinal>
+              <family>dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>37430</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>explicit</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[explicit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>explicit</remote-alias>
+              <ordinal>7</ordinal>
+              <family>dataset.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>danceability</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[danceability]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>danceability</remote-alias>
+              <ordinal>8</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2962</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>energy</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[energy]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>energy</remote-alias>
+              <ordinal>9</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3660</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>key</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[key]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>key</remote-alias>
+              <ordinal>10</ordinal>
+              <family>dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>loudness</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[loudness]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>loudness</remote-alias>
+              <ordinal>11</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24701</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>mode</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[mode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>mode</remote-alias>
+              <ordinal>12</ordinal>
+              <family>dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>speechiness</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[speechiness]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>speechiness</remote-alias>
+              <ordinal>13</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3441</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>acousticness</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[acousticness]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>acousticness</remote-alias>
+              <ordinal>14</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9089</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>instrumentalness</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[instrumentalness]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>instrumentalness</remote-alias>
+              <ordinal>15</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12482</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>liveness</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[liveness]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>liveness</remote-alias>
+              <ordinal>16</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3763</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>valence</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[valence]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>valence</remote-alias>
+              <ordinal>17</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4448</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tempo</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[tempo]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tempo</remote-alias>
+              <ordinal>18</ordinal>
+              <family>dataset.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>34123</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>time_signature</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[time_signature]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>time_signature</remote-alias>
+              <ordinal>19</ordinal>
+              <family>dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>track_genre</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[track_genre]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>track_genre</remote-alias>
+              <ordinal>20</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>114</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_42128350ED09432F9319D4291F1F3AED]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Selected Audio Feature' datatype='string' name='[Parameter 2439546192486401]' param-domain-type='list' role='measure' type='nominal' value='&quot;Danceability&quot;'>
+          <calculation class='tableau' formula='&quot;Danceability&quot;' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='dataset.csv' id='dataset.csv_42128350ED09432F9319D4291F1F3AED'>
+            <properties context=''>
+              <relation connection='textscan.00h0iob0qw7r4r1h5hr9h0gwqg4h' name='dataset.csv' table='[dataset#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='F1' ordinal='0' />
+                  <column datatype='string' name='track_id' ordinal='1' />
+                  <column datatype='string' name='artists' ordinal='2' />
+                  <column datatype='string' name='album_name' ordinal='3' />
+                  <column datatype='string' name='track_name' ordinal='4' />
+                  <column datatype='integer' name='popularity' ordinal='5' />
+                  <column datatype='integer' name='duration_ms' ordinal='6' />
+                  <column datatype='boolean' name='explicit' ordinal='7' />
+                  <column datatype='real' name='danceability' ordinal='8' />
+                  <column datatype='real' name='energy' ordinal='9' />
+                  <column datatype='integer' name='key' ordinal='10' />
+                  <column datatype='real' name='loudness' ordinal='11' />
+                  <column datatype='integer' name='mode' ordinal='12' />
+                  <column datatype='real' name='speechiness' ordinal='13' />
+                  <column datatype='real' name='acousticness' ordinal='14' />
+                  <column datatype='real' name='instrumentalness' ordinal='15' />
+                  <column datatype='real' name='liveness' ordinal='16' />
+                  <column datatype='real' name='valence' ordinal='17' />
+                  <column datatype='real' name='tempo' ordinal='18' />
+                  <column datatype='integer' name='time_signature' ordinal='19' />
+                  <column datatype='string' name='track_genre' ordinal='20' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Popularity Explorer'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.0omq7r31yg1xsf17mfg0y1lwowl9' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0omq7r31yg1xsf17mfg0y1lwowl9'>
+            <column caption='Danceability (bin)' datatype='integer' name='[Danceability (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='-2' formula='[danceability]' peg='0' size='0.05' />
+            </column>
+            <column caption='Energy (bin)' datatype='integer' name='[Energy (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='-2' formula='[energy]' peg='0' size='0.05' />
+            </column>
+            <column-instance column='[popularity]' derivation='Avg' name='[avg:popularity:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[track_id]' derivation='CountD' name='[ctd:track_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Danceability' datatype='real' name='[danceability]' role='measure' type='quantitative' />
+            <column caption='Energy' datatype='real' name='[energy]' role='measure' type='quantitative' />
+            <column-instance column='[Danceability (bin)]' derivation='None' name='[none:Danceability (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Energy (bin)]' derivation='None' name='[none:Energy (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[track_genre]' derivation='None' name='[none:track_genre:nk]' pivot='key' type='nominal' />
+            <column caption='Popularity' datatype='integer' name='[popularity]' role='measure' type='quantitative' />
+            <column caption='Track Genre' datatype='string' name='[track_genre]' role='dimension' type='nominal' />
+            <column caption='Track Id' datatype='string' name='[track_id]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <natural-sort column='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:Energy (bin):ok]' direction='DESC' />
+          <filter class='categorical' column='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:track_genre:nk]' filter-group='4'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;acoustic&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;afrobeat&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;alt-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;alternative&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;ambient&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;anime&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;black-metal&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;bluegrass&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;blues&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;brazil&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;breakbeat&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;british&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;cantopop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;chicago-house&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;children&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;chill&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;classical&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;club&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;comedy&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;country&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;dance&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;dancehall&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;death-metal&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;deep-house&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;detroit-techno&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;disco&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;disney&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;drum-and-bass&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;dub&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;dubstep&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;edm&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;electro&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;electronic&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;emo&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;folk&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;forro&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;french&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;funk&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;garage&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;german&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;gospel&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;goth&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;grindcore&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;groove&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;grunge&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;guitar&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;happy&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;hard-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;hardcore&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;hardstyle&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;heavy-metal&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;hip-hop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;honky-tonk&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;house&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;idm&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;indian&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;indie&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;indie-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;industrial&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;iranian&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;j-dance&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;j-idol&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;j-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;j-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;jazz&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;k-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;kids&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;latin&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;latino&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;malay&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;mandopop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;metal&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;metalcore&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;minimal-techno&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;mpb&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;new-age&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;opera&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;pagode&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;party&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;piano&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;pop-film&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;power-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;progressive-house&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;psych-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;punk&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;punk-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;r-n-b&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;reggae&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;reggaeton&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;rock-n-roll&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;rockabilly&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;romance&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;sad&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;salsa&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;samba&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;sertanejo&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;show-tunes&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;singer-songwriter&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;ska&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;sleep&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;songwriter&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;soul&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;spanish&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;study&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;swedish&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;synth-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;tango&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;techno&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;trance&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;trip-hop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;turkish&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;world-music&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:track_genre:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[avg:popularity:qk]' palette='red_blue_diverging_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[avg:popularity:qk]' />
+              <size column='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[ctd:track_id:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='4.1456303596496582' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:Energy (bin):ok]</rows>
+        <cols>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:Danceability (bin):ok]</cols>
+        <show-full-range>
+          <column>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[Danceability (bin)]</column>
+          <column>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[Energy (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{BBEBB825-5C31-407C-A83F-8EA87E86D9B1}' />
+    </worksheet>
+    <worksheet name='Popularity Group'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.0omq7r31yg1xsf17mfg0y1lwowl9' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Selected Audio Feature' datatype='string' name='[Parameter 2439546192486401]' param-domain-type='list' role='measure' type='nominal' value='&quot;Danceability&quot;'>
+              <calculation class='tableau' formula='&quot;Danceability&quot;' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0omq7r31yg1xsf17mfg0y1lwowl9'>
+            <column caption='Popularity Group' datatype='string' name='[Calculation_2439546181193728]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [popularity] &lt; 35 THEN &quot;Low&quot;&#13;&#10;ELSEIF [popularity] &lt; 70 THEN &quot;Medium&quot;&#13;&#10;ELSE &quot;High&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Dynamic Feature Value' datatype='real' name='[Calculation_2439546193076226]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='CASE [Parameters].[Parameter 2439546192486401]&#13;&#10;WHEN &quot;Danceability&quot; THEN [danceability]&#13;&#10;WHEN &quot;Energy&quot; THEN [energy]&#13;&#10;WHEN &quot;Tempo&quot; THEN [tempo]&#13;&#10;WHEN &quot;Valence&quot; THEN [valence]&#13;&#10;WHEN &quot;Acousticness&quot; THEN [acousticness]&#13;&#10;END' />
+            </column>
+            <column caption='Acousticness' datatype='real' name='[acousticness]' role='measure' type='quantitative' />
+            <column caption='Danceability' datatype='real' name='[danceability]' role='measure' type='quantitative' />
+            <column caption='Energy' datatype='real' name='[energy]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_2439546181193728]' derivation='None' name='[none:Calculation_2439546181193728:nk]' pivot='key' type='nominal' />
+            <column-instance column='[track_genre]' derivation='None' name='[none:track_genre:nk]' pivot='key' type='nominal' />
+            <column caption='Popularity' datatype='integer' name='[popularity]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_2439546193076226]' derivation='Sum' name='[sum:Calculation_2439546193076226:qk]' pivot='key' type='quantitative' />
+            <column caption='Tempo' datatype='real' name='[tempo]' role='measure' type='quantitative' />
+            <column caption='Track Genre' datatype='string' name='[track_genre]' role='dimension' type='nominal' />
+            <column caption='Valence' datatype='real' name='[valence]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:Calculation_2439546181193728:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Low&quot;</bucket>
+              <bucket>&quot;Medium&quot;</bucket>
+              <bucket>&quot;High&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='categorical' column='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:track_genre:nk]' filter-group='4'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;acoustic&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;afrobeat&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;alt-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;alternative&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;ambient&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;anime&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;black-metal&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;bluegrass&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;blues&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;brazil&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;breakbeat&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;british&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;cantopop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;chicago-house&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;children&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;chill&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;classical&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;club&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;comedy&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;country&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;dance&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;dancehall&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;death-metal&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;deep-house&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;detroit-techno&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;disco&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;disney&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;drum-and-bass&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;dub&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;dubstep&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;edm&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;electro&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;electronic&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;emo&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;folk&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;forro&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;french&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;funk&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;garage&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;german&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;gospel&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;goth&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;grindcore&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;groove&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;grunge&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;guitar&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;happy&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;hard-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;hardcore&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;hardstyle&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;heavy-metal&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;hip-hop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;honky-tonk&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;house&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;idm&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;indian&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;indie&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;indie-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;industrial&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;iranian&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;j-dance&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;j-idol&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;j-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;j-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;jazz&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;k-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;kids&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;latin&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;latino&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;malay&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;mandopop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;metal&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;metalcore&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;minimal-techno&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;mpb&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;new-age&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;opera&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;pagode&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;party&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;piano&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;pop-film&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;power-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;progressive-house&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;psych-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;punk&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;punk-rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;r-n-b&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;reggae&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;reggaeton&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;rock&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;rock-n-roll&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;rockabilly&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;romance&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;sad&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;salsa&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;samba&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;sertanejo&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;show-tunes&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;singer-songwriter&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;ska&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;sleep&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;songwriter&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;soul&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;spanish&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;study&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;swedish&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;synth-pop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;tango&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;techno&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;trance&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;trip-hop&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;turkish&quot;' />
+              <groupfilter function='member' level='[none:track_genre:nk]' member='&quot;world-music&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:track_genre:nk]</column>
+          </slices>
+          <aggregation value='false' />
+        </view>
+        <style>
+          <style-rule element='refboxplot'>
+            <format attr='fill-color' id='refline0' value='#f0f0f0d9' />
+            <format attr='palette' id='refline0' value='bp_ltgreen' />
+            <format attr='opacity' id='refline0' value='167' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <reference-line axis-column='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[sum:Calculation_2439546193076226:qk]' boxplot-mark-exclusion='true' boxplot-whisker-type='standard' enable-instant-analytics='true' formula='average' id='refline0' label-type='none' probability='95' scope='per-cell' symmetric='false' value-column='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[sum:Calculation_2439546193076226:qk]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#ff9da7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[sum:Calculation_2439546193076226:qk]</rows>
+        <cols>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:Calculation_2439546181193728:nk]</cols>
+      </table>
+      <simple-id uuid='{267FC9E1-9CDA-4F7C-818B-47E02A06FFDA}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Popularity Explorer'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[avg:popularity:qk]' type='color' />
+            <card pane-specification-id='0' param='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[ctd:track_id:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[avg:popularity:qk]</field>
+            <field>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:Danceability (bin):ok]</field>
+            <field>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:Energy (bin):ok]</field>
+            <field>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:track_id:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{9113DC7D-2D68-4F0B-92F6-D88CDD72EE0C}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Popularity Group'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:track_genre:nk]' type='filter' />
+            <card mode='compact' param='[Parameters].[Parameter 2439546192486401]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:Calculation_2439546181193728:nk]</field>
+            <field>[federated.0omq7r31yg1xsf17mfg0y1lwowl9].[none:track_genre:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4EAB3632-31CF-460A-AB20-AC809912D4B5}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Popularity Explorer' width='192'>
+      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
+      rkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Popularity Group' width='192'>
+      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
+      FwAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
