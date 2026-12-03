@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Behind the Beat</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+
+    <h1>Behind the Beat</h1>
+    <h3>Exploring Spotify Music Trends and Popularity</h3>
+    <p>DS 330 Final Project | Penn State University</p>
+
+    <hr>
+
+    <h2>Overview</h2>
+
+    <p>
+        This project explores how musical characteristics
+        such as danceability, energy, tempo, and valence
+        relate to song popularity across different genres
+        through interactive data visualizations.
+    </p>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3>89,740</h3>
+            <p>Unique Tracks</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>114</h3>
+            <p>Music Genres</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>33.32</h3>
+            <p>Average Popularity</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>9</h3>
+            <p>Audio Features</p>
+        </div>
+
+    </div>
+
+    <h2>Why We're Doing This</h2>
+
+    <p>
+        Breaking into the music industry can be challenging,
+        especially for smaller and emerging artists who lack
+        access to the resources and analytics available to
+        established musicians.
+    </p>
+
+    <p>
+        Our goal is to help emerging artists improve their
+        chances of reaching a wider audience by identifying
+        musical characteristics and trends associated with
+        higher popularity. Through interactive visualizations,
+        artists can explore what performs well within their
+        genres and make more informed creative and promotional
+        decisions.
+    </p>
+
+    <p>
+        While there is no guaranteed formula for creating a hit
+        song, data can provide emerging artists with valuable
+        insights while allowing them to maintain their own
+        creative identity.
+    </p>
+
+    <hr>
+
+    <h2>1. Genre Popularity</h2>
+
+    <p>
+        Compare the number of highly popular tracks
+        and average popularity across music genres.
+        Explore which genres stand out and how popularity
+        varies across genres within our dataset.
+    </p>
+
+    <p>
+        <strong>Rectangle Size:</strong> Number of highly
+        popular tracks (popularity score of 70 or above).
+    </p>
+
+    <p>
+        <strong>Rectangle Color:</strong> Average popularity
+        of all tracks within the genre.
+    </p>
+
+    <div class="legend">
+        <span>Lower Average Popularity</span>
+        <div class="color-gradient"></div>
+        <span>Higher Average Popularity</span>
+    </div>
+
+    <p>
+        Hover over a genre to view its detailed statistics.
+        Genres without any highly popular tracks are not displayed.
+    </p>
+
+    <label for="genre-filter">Number of genres to display:</label>
+
+    <select id="genre-filter">
+        <option value="all">All eligible genres</option>
+        <option value="10">Top 10 genres</option>
+        <option value="25">Top 25 genres</option>
+        <option value="50">Top 50 genres</option>
+    </select>
+
+    <p class="filter-note">
+        Genres are ranked by the number of highly popular tracks.
+    </p>
+
+    <div class="chart" id="treemap"></div>
+
+    <h2>2. Audio Feature Correlations</h2>
+
+    <p>
+        Explore the strength and direction of correlations
+        between audio features and popularity across genres.
+        Identify which musical characteristics are most
+        strongly associated with popularity within each genre.
+    </p>
+
+    <div class="chart" id="heatmap"></div>
+
+    <h2>3. Audio Feature Distributions</h2>
+
+    <p>
+        Compare the distributions of musical characteristics
+        across low, medium, and high popularity groups.
+        Examine differences in medians, variability,
+        and outliers.
+    </p>
+
+    <div class="chart" id="tableau-boxplot">
+        Tableau visualization coming soon.
+    </div>
+
+    <h2>4. Popularity Dashboard</h2>
+
+    <p>
+        Explore relationships between musical characteristics
+        and track popularity within individual genres.
+        Use interactive filters to investigate patterns
+        relevant to your musical interests.
+    </p>
+
+    <div class="chart" id="tableau-dashboard">
+        Tableau dashboard coming soon.
+    </div>
+
+    <hr>
+
+    <h2>About the Data</h2>
+
+    <p>
+        Source:
+        <a href="https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset">
+            Spotify Tracks Dataset
+        </a>
+    </p>
+
+    <p>
+        The original dataset contains 114,000 records.
+        After removing missing values and duplicate
+        track-genre combinations, our cleaned dataset
+        contains 113,549 records representing 89,740
+        unique tracks across 114 genres.
+    </p>
+
+    <p>
+        For our analysis, popularity scores are divided
+        into three groups: low (0-39), medium (40-69),
+        and high (70-100). These thresholds were selected
+        for this project and are not official Spotify
+        popularity categories.
+    </p>
+
+    <p>
+        The relationships identified in this project
+        represent statistical associations and do not
+        imply causation or guarantee future success.
+    </p>
+
+    <hr>
+
+    <p>
+        Behind the Beat | DS 330 Visual Analytics |
+        Penn State University
+    </p>
+
+    <script src="treemap.js"></script>
+    <script src="heatmap.js"></script>
+
+</body>
+</html>
