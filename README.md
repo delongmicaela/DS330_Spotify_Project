@@ -11,13 +11,13 @@ We are using the Spotify Tracks Dataset sourced from Kaggle:
 Spotify Tracks Dataset (Maharshi Pandya, Kaggle)
 
 Data Preprocessing & Derived Metrics 
-Data Cleaning:
-Derived Popularity Tiers:
-Genre Aggregations & Correlations: Computed per-genre track counts, mean popularity scores, and Pearson correlation matrices between audio attributes and popularity. 
+1. Data Cleaning:
+2. Derived Popularity Tiers:
+3. Genre Aggregations & Correlations: Computed per-genre track counts, mean popularity scores, and Pearson correlation matrices between audio attributes and popularity. 
 
 Visual Idioms & Interactive Features
 Moving beyond the basics of visualizations we are integrating four coordinated visual idioms:
-D3.js Interactive Genre Map (Genre Popularity)
+1. D3.js Interactive Genre Map (Genre Popularity)
 Encodings: 
 Interaction:
 D3.js Correlation Heatmap (What Drives Popularity)
