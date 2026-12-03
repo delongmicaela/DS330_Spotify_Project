@@ -18,19 +18,20 @@ Data Preprocessing & Derived Metrics
 Visual Idioms & Interactive Features
 Moving beyond the basics of visualizations we are integrating four coordinated visual idioms:
 1. D3.js Interactive Genre Map (Genre Popularity)
-Encodings: 
-Interaction:
-D3.js Correlation Heatmap (What Drives Popularity)
-Encodings:
-Interaction:
-Tableau Interactive Box Plots (Explore Popular Tracks)
-Encodings: Displays medians, IQR, whiskers and outlier across the popularity tiers.
-Interaction:Dynamic dropdown filters allow users to slice Track Gener and swap audio dimensions via a Selected Audio Feature parameter calculated in Tableau.
-Tableau Popularity Explorer Grid (Popularity Dashboard)
-Encodings: A 2d binned matrix (0.05 bin increments) plotting Danceability v. Energy, where the square color encodes AVG(Popularity) and square size encodes track density (CNTD(Track ID)). 
+a. Encodings: 
+b. Interaction:
+2. D3.js Correlation Heatmap (What Drives Popularity)
+a. Encodings:
+b. Interaction:
+3.Tableau Interactive Box Plots (Explore Popular Tracks)
+a. Encodings: Displays medians, IQR, whiskers and outlier across the popularity tiers.
+b. Interaction: Dynamic dropdown filters allow users to slice Track Gener and swap audio dimensions via a Selected Audio Feature parameter calculated in Tableau.
+4.Tableau Popularity Explorer Grid (Popularity Dashboard)
+a.Encodings: A 2d binned matrix (0.05 bin increments) plotting Danceability v. Energy, where the square color encodes AVG(Popularity) and square size encodes track density (CNTD(Track ID)).
+b. Interaction: Linked genre filtering and cross-view highlighting isolated “sweet spot” feature combinations within any chosen genre. 
 
 Collaboration & Project Board
 Managing tasks using GutHub and sync twice weekly to review pull requests and test cross-platform integration:
-Harshi - Data & D3.js Lead: Built the Python preprocessing pipeline, engineered the D3.js treemap and correlation heatmap and integrated the responsive HTML/CSS web shell. 
-Micaela - Tableau Lead: Designed the Popularity Group calculated fields, Selected Audio Feature parameter controls, disaggregated box plots, binned popularity explorer, and Tableau Public web embed. 
+1. Harshi - Data & D3.js Lead: Built the Python preprocessing pipeline, engineered the D3.js treemap and correlation heatmap and integrated the responsive HTML/CSS web shell. 
+2. Micaela - Tableau Lead: Designed the Popularity Group calculated fields, Selected Audio Feature parameter controls, disaggregated box plots, binned popularity explorer, and Tableau Public web embed. 
 
