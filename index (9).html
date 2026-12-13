@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Behind the Beat</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+
+    <h1>Behind the Beat</h1>
+    <h3>Exploring Spotify Music Trends and Popularity</h3>
+    <p>DS 330 Final Project | Penn State University</p>
+
+    <hr>
+
+    <h2>Overview</h2>
+
+    <p>
+        This project explores how musical characteristics
+        such as danceability, energy, tempo, and valence
+        relate to song popularity across different genres
+        through interactive data visualizations.
+    </p>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3>89,740</h3>
+            <p>Unique Tracks</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>114</h3>
+            <p>Music Genres</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>33.32</h3>
+            <p>Average Popularity</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>9</h3>
+            <p>Audio Features</p>
+        </div>
+
+    </div>
+
+    <h2>Why We're Doing This</h2>
+
+    <p>
+        Breaking into the music industry can be challenging,
+        especially for smaller and emerging artists who lack
+        access to the resources and analytics available to
+        established musicians.
+    </p>
+
+    <p>
+        Our goal is to help emerging artists improve their
+        chances of reaching a wider audience by identifying
+        musical characteristics and trends associated with
+        higher popularity. Through interactive visualizations,
+        artists can explore what performs well within their
+        genres and make more informed creative and promotional
+        decisions.
+    </p>
+
+    <p>
+        While there is no guaranteed formula for creating a hit
+        song, data can provide emerging artists with valuable
+        insights while allowing them to maintain their own
+        creative identity.
+    </p>
+
+    <hr>
+
+    <h2>1. Genre Popularity</h2>
+
+    <p>
+        Compare the number of highly popular tracks
+        and average popularity across music genres.
+        Explore which genres stand out and how popularity
+        varies across genres within our dataset.
+    </p>
+
+    <p>
+        <strong>Rectangle Size:</strong> Number of highly
+        popular tracks (popularity score of 70 or above).
+    </p>
+
+    <p>
+        <strong>Rectangle Color:</strong> Average popularity
+        of all tracks within the genre.
+    </p>
+
+    <div class="legend">
+        <span>Lower Average Popularity</span>
+        <div class="color-gradient"></div>
+        <span>Higher Average Popularity</span>
+    </div>
+
+    <p>
+        Hover over a genre to view its detailed statistics.
+        Genres without any highly popular tracks are not displayed.
+    </p>
+
+    <label for="genre-filter">Number of genres to display:</label>
+
+    <select id="genre-filter">
+        <option value="all">All eligible genres</option>
+        <option value="10">Top 10 genres</option>
+        <option value="25">Top 25 genres</option>
+        <option value="50">Top 50 genres</option>
+    </select>
+
+    <p class="filter-note">
+        Genres are ranked by the number of highly popular tracks.
+    </p>
+
+    <div class="chart" id="treemap"></div>
+
+    <h2>2. Audio Feature Correlations</h2>
+
+    <p>
+        Explore the strength and direction of correlations
+        between audio features and popularity across genres.
+        Identify which musical characteristics are most
+        strongly associated with popularity within each genre.
+    </p>
+
+    <div class="chart" id="heatmap"></div>
+
+    <h2>3. Audio Feature Distributions</h2>
+
+    <p>
+        Compare the distributions of musical characteristics
+        across low, medium, and high popularity groups.
+        Examine differences in medians, variability,
+        and outliers.
+    </p>
+
+    <div class="chart" id="tableau-boxplot">
+        <div class='tableauPlaceholder' id='viz1797173315846' style='position: relative'>
+            <noscript>
+                <a href='#'>
+                    <img alt='Correlation Box Plots ' src='https://public.tableau.com/static/images/Up/UpdatedSpotifyTableau/CorrelationBoxPlots/1_rss.png' style='border: none' />
+                </a>
+            </noscript>
+            <object class='tableauViz' style='display:none;'>
+                <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                <param name='embed_code_version' value='3' />
+                <param name='site_root' value='' />
+                <param name='name' value='UpdatedSpotifyTableau/CorrelationBoxPlots' />
+                <param name='tabs' value='no' />
+                <param name='toolbar' value='yes' />
+                <param name='static_image' value='https://public.tableau.com/static/images/Up/UpdatedSpotifyTableau/CorrelationBoxPlots/1.png' />
+                <param name='animate_transition' value='yes' />
+                <param name='display_static_image' value='yes' />
+                <param name='display_spinner' value='yes' />
+                <param name='display_overlay' value='yes' />
+                <param name='display_count' value='yes' />
+                <param name='language' value='en-US' />
+            </object>
+        </div>
+        <script type='text/javascript'>
+            var divElement = document.getElementById('viz1797173315846');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            vizElement.style.width = '100%';
+            vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+    </div>
+
+    <h2>4. Genre Explorer</h2>
+
+    <p>
+        Compare average track popularity and popular track
+        percentage across genres and popularity tiers.
+    </p>
+
+    <div class="chart" id="tableau-genre-explorer">
+        <div class='tableauPlaceholder' id='viz1797173329175' style='position: relative'>
+            <noscript>
+                <a href='#'>
+                    <img alt='Genre Explorer ' src='https://public.tableau.com/static/images/Up/UpdatedSpotifyTableau/GenreExplorer/1_rss.png' style='border: none' />
+                </a>
+            </noscript>
+            <object class='tableauViz' style='display:none;'>
+                <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                <param name='embed_code_version' value='3' />
+                <param name='site_root' value='' />
+                <param name='name' value='UpdatedSpotifyTableau/GenreExplorer' />
+                <param name='tabs' value='no' />
+                <param name='toolbar' value='yes' />
+                <param name='static_image' value='https://public.tableau.com/static/images/Up/UpdatedSpotifyTableau/GenreExplorer/1.png' />
+                <param name='animate_transition' value='yes' />
+                <param name='display_static_image' value='yes' />
+                <param name='display_spinner' value='yes' />
+                <param name='display_overlay' value='yes' />
+                <param name='display_count' value='yes' />
+                <param name='language' value='en-US' />
+                <param name='filter' value='publish=yes' />
+            </object>
+        </div>
+        <script type='text/javascript'>
+            var divElement = document.getElementById('viz1797173329175');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            vizElement.style.width = '100%';
+            vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+    </div>
+
+    <hr>
+
+    <h2>About the Data</h2>
+
+    <p>
+        Source:
+        <a href="https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset">
+            Spotify Tracks Dataset
+        </a>
+    </p>
+
+    <p>
+        The original dataset contains 114,000 records.
+        After removing missing values and duplicate
+        track-genre combinations, our cleaned dataset
+        contains 113,549 records representing 89,740
+        unique tracks across 114 genres.
+    </p>
+
+    <p>
+        For our analysis, popularity scores are divided
+        into three groups: low (0-39), medium (40-69),
+        and high (70-100). These thresholds were selected
+        for this project and are not official Spotify
+        popularity categories.
+    </p>
+
+    <p>
+        The relationships identified in this project
+        represent statistical associations and do not
+        imply causation or guarantee future success.
+    </p>
+
+    <hr>
+
+    <p>
+        Behind the Beat | DS 330 Visual Analytics |
+        Penn State University
+    </p>
+
+    <script src="treemap.js"></script>
+    <script src="heatmap.js"></script>
+
+</body>
+</html>
